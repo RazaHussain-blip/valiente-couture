@@ -123,6 +123,7 @@ function LightboxImage({ image }) {
   const crop = image.lightbox || {};
   return (
     <div className="lightbox__frame">
+      {image.note && <p className="lightbox__note">{image.note}</p>}
       <picture>
         <source type="image/webp" srcSet={`${image.webp}-1170.webp`} />
         <img

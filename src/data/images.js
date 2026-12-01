@@ -104,7 +104,8 @@ export const images = {
   parisButtonsGallery: [photos.ungaroLining, photos.greenBlouse, photos.buttonCollection],
   tailoringProcess: photos.inProgress,
   fitting: photos.clientJumpsuit,
-  fittingGallery: [photos.clientJumpsuit, photos.strawberryPocket, photos.jeansPocket, photos.greenBlouse],
+  fittingGallery: [photos.clientJumpsuit, photos.strawberryPocket, photos.jeansPocket,
+    { ...photos.greenBlouse, note: "These are real crystals" }], // `note` shows as a label on the photo in the slider
 
   /* Services */
   serviceBespoke: photos.waffleKnit,
