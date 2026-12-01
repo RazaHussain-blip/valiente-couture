@@ -39,6 +39,8 @@ const photos = {
     { position: "50% 35%" }),
   showJacketDetail: img("coat img-2.jpeg", "Close-up of the show jacket's shaped seams, hand-finished pocket and snaffle-bit buttons", 900, 1600,
     { position: "60% 40%" }),
+  heroTweed: img("hero-tweed-jacket.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 288, 432,
+    { position: "50% 25%" }), // low-resolution copy - replace with the full-size original when available
   showJacketAtelier: img("coat img-3.jpeg", "Tailored show jacket and silk stock on a wooden dress form in the atelier", 922, 1600,
     { position: "35% 45%" }),
   tweedJacket: img("portfolio-img-1.jpeg", "Dianna's hand resting on a Chanel-style tweed jacket with braided trim", 1170, 1172,
@@ -66,7 +68,7 @@ const photos = {
 export const images = {
   /* Hero composition (crossfades if several). A transparent PNG cut-out
      would sit even more naturally on the fabric. */
-  heroSlides: [photos.showJacketAtelier],
+  heroSlides: [photos.heroTweed],
 
   /* Story */
   diannaPortrait: photos.ownerFitting,
