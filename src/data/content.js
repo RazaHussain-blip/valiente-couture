@@ -145,6 +145,8 @@ export const processSteps = [
       "There is another important consideration that should never be overlooked: comfort. Without comfort there is no elegance. This is a major concern when having a special piece made. Fit is essential, and the right fit should feel natural and non-restrictive. Considerable time is spent ensuring that each garment feels as wonderful to wear as it looks.",
     ],
     image: images.fitting,
+    ratio: "4 / 5",
+    gallery: images.fittingGallery,
   },
 ];
 

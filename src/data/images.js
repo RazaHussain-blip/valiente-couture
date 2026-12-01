@@ -54,6 +54,10 @@ const photos = {
   greenBlouse: img("green-blouse-glass-buttons.jpeg", "Sheer green printed blouse with square glass buttons and beading on a dress form", 576, 768,
     { position: "50% 30%" }),
   buttonCollection: img("button-collection.jpeg", "A collection of glass, crystal and jet buttons", 576, 768),
+  clientJumpsuit: img("client-black-jumpsuit-smile.jpeg", "A smiling client in a comfortable black jumpsuit made by Dianna", 511, 768,
+    { position: "50% 20%" }),
+  strawberryPocket: img("embroidered-pocket-strawberry-print.jpeg", "Embroidered turquoise pocket on a strawberry-print fabric", 576, 768),
+  jeansPocket: img("turquoise-jeans-embroidered-pocket.jpeg", "Turquoise jeans in progress with an embroidered back pocket on the cutting table", 576, 768),
   heroTweed: img("hero-tweed-jacket.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 288, 432,
     { position: "50% 25%" }), // low-resolution copy - replace with the full-size original when available
   showJacketAtelier: img("coat img-3.jpeg", "Tailored show jacket and silk stock on a wooden dress form in the atelier", 922, 1600,
@@ -99,7 +103,8 @@ export const images = {
   parisButtons: photos.ungaroLining,
   parisButtonsGallery: [photos.ungaroLining, photos.greenBlouse, photos.buttonCollection],
   tailoringProcess: photos.inProgress,
-  fitting: photos.showJacketAtelier,
+  fitting: photos.clientJumpsuit,
+  fittingGallery: [photos.clientJumpsuit, photos.strawberryPocket, photos.jeansPocket, photos.greenBlouse],
 
   /* Services */
   serviceBespoke: photos.waffleKnit,
