@@ -50,6 +50,10 @@ const photos = {
   redButtons: img("red-tweed-buttons.jpeg", "Red buttons with twisted silver rings on a pink and orange tweed jacket", 480, 600),
   pinkCollar: img("pink-tweed-collar-button.jpeg", "Collar of a pink tweed jacket fastened with a red and silver button", 1080, 1080),
   pinkLining: img("pink-tweed-printed-lining.jpeg", "Pink tweed jacket with a colourful printed silk lining", 1080, 1080),
+  ungaroLining: img("ungaro-lining-red-button.jpeg", "Emanuel Ungaro printed silk lining and a red button on a pink tweed jacket", 612, 612),
+  greenBlouse: img("green-blouse-glass-buttons.jpeg", "Sheer green printed blouse with square glass buttons and beading on a dress form", 576, 768,
+    { position: "50% 30%" }),
+  buttonCollection: img("button-collection.jpeg", "A collection of glass, crystal and jet buttons", 576, 768),
   heroTweed: img("hero-tweed-jacket.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 288, 432,
     { position: "50% 25%" }), // low-resolution copy - replace with the full-size original when available
   showJacketAtelier: img("coat img-3.jpeg", "Tailored show jacket and silk stock on a wooden dress form in the atelier", 922, 1600,
@@ -92,7 +96,8 @@ export const images = {
   fabricsButtons: photos.floralTrousers,
   fabricSources: photos.redButtons,
   fabricSourcesGallery: [photos.redButtons, photos.pinkCollar, photos.pinkLining],
-  parisButtons: photos.showJacketDetail,
+  parisButtons: photos.ungaroLining,
+  parisButtonsGallery: [photos.ungaroLining, photos.greenBlouse, photos.buttonCollection],
   tailoringProcess: photos.inProgress,
   fitting: photos.showJacketAtelier,
 

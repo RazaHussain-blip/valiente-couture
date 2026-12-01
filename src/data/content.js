@@ -123,6 +123,8 @@ export const processSteps = [
       "Dianna enjoys exploring these choices with her clients, looking through the possibilities and answering their questions. Each little detail contributes to the character of the finished garment, and as the choices come together, the excitement builds.",
     ],
     image: images.parisButtons,
+    ratio: "1 / 1", // square photo
+    gallery: images.parisButtonsGallery, // clicking the photo opens these in a slider
   },
   {
     number: "04",
