@@ -114,8 +114,8 @@ export const images = {
   fabricsButtons: photos.floralTrousers,
   fabricSources: photos.redButtons,
   fabricSourcesGallery: [photos.redButtons, photos.pinkCollar, photos.pinkLining],
-  parisButtons: photos.ungaroLining,
-  parisButtonsGallery: [photos.ungaroLining, photos.greenBlouse, photos.buttonCollection],
+  parisButtons: photos.greenBlouse,
+  parisButtonsGallery: [photos.greenBlouse, photos.ungaroLining, photos.buttonCollection],
   tailoringProcess: { ...photos.inProgress, note: "Inside finished with silk" }, // label shown on the photo
   tailoringProcessGallery: [{ ...photos.inProgress, note: "Inside finished with silk" },
     photos.coatLabel, photos.coatLining, photos.jacketCollar, photos.jacketSide, photos.jacketBack],
