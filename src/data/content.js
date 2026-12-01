@@ -36,7 +36,7 @@ export const sections = [
 export const hero = {
   eyebrow: brand.tagline,
   titleLines: ["Fashion, elegance", "and", "comfort."],
-  text: "Dianna creates one-of-a-kind garments that complement her clients’ style and fit in every way.",
+  text: "Dianna creates custom garments that complement her clients’ style and fit in every way.",
   cta: { label: "Discover Our Story", href: "#story" },
 };
 
@@ -160,14 +160,14 @@ export const creations = {
     "Couture garments",
     "Equestrian wear",
     "Jackets and breeches",
-    "One-of-a-kind garments",
+    "Custom garments",
   ],
 };
 
 /** Gallery titles are garment types / phrases from the copy. */
 export const portfolio = [
   { title: "Chanel-style jackets", image: images.jackets },
-  { title: "One-of-a-kind garments", image: images.dresses },
+  { title: "Custom garments", image: images.dresses },
   { title: "Unrivalled fit and finish", image: images.coats },
   { title: "Finishing touches", image: images.coutureDetails },
   { title: "Equestrian wear", image: images.equestrian },
