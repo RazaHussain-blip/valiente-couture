@@ -149,6 +149,6 @@ export const logo = {
 export const galleries = {
   evening: [photos.blackJumpsuit, photos.plaidDress, photos.laceHem],
   outerwear: [photos.linedCoat, photos.camelCoat, photos.houndstooth],
-  tailoring: [photos.linenTrousers, photos.inProgress, photos.showJacketAtelier, photos.showJacketDetail],
+  tailoring: [photos.inProgress, photos.jacketCollar, photos.coatLabel],
   bespoke: [photos.waffleKnit, photos.tweedJacket, photos.ownerFitting, photos.owner],
 };
