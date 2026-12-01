@@ -23,9 +23,12 @@ export default function StorySection() {
         <div className="story-rows">
           {story.chapters.map((chapter) => (
             <article key={chapter.numeral} className="story-row" data-reveal>
-              <div className="story-row__media">
-                <Photo image={chapter.image} className="story-row__photo" sizes="(min-width: 900px) 40vw, 92vw" />
-              </div>
+              <figure className="story-row__figure">
+                {chapter.imageCaption && <figcaption className="story-row__caption">{chapter.imageCaption}</figcaption>}
+                <div className="story-row__media">
+                  <Photo image={chapter.image} className="story-row__photo" sizes="(min-width: 900px) 40vw, 92vw" />
+                </div>
+              </figure>
               <div className="story-row__body">
                 <span className="story-row__marker" aria-hidden="true">
                   {chapter.numeral}

@@ -736,6 +736,21 @@ main > section {
   align-items: center;
 }
 
+.story-row__figure {
+  margin: 0;
+}
+
+/* small line of text above a row photo */
+.story-row__caption {
+  margin-bottom: 0.9rem;
+  color: var(--rose);
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.4;
+  text-align: center;
+}
+
 .story-row__media {
   padding: 10px;
   background: var(--paper);
@@ -787,7 +802,7 @@ main > section {
   }
 
   /* even rows: text left, photo right */
-  .story-row:nth-child(even) .story-row__media {
+  .story-row:nth-child(even) .story-row__figure {
     order: 1;
   }
 

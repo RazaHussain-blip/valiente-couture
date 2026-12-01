@@ -41,6 +41,8 @@ const photos = {
     { position: "60% 40%" }),
   floralDress: img("dianna-floral-dress.jpeg", "Dianna fitting a floral sleeveless dress on a dress form beside an antique mirror", 624, 417,
     { position: "55% 40%" }),
+  riosValiente: img("dianna-rios-valiente.jpeg", "Dianna with her grey horse Rio's Valiente outside the stable", 894, 903,
+    { position: "50% 8%" }),
   heroTweed: img("hero-tweed-jacket.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 288, 432,
     { position: "50% 25%" }), // low-resolution copy - replace with the full-size original when available
   showJacketAtelier: img("coat img-3.jpeg", "Tailored show jacket and silk stock on a wooden dress form in the atelier", 922, 1600,
@@ -75,6 +77,7 @@ export const images = {
   /* Story */
   diannaPortrait: photos.ownerFitting,
   storyFabric: photos.floralDress,
+  storyEquestrian: photos.riosValiente,
   fabricSelection: photos.laceHem,
 
   /* Process (personal style cards) */
