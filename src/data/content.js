@@ -60,7 +60,7 @@ export const story = {
       title: "Fabric and design",
       text:
         "Dianna has been passionate about fabric and design for her whole life. As a four-year-old child, hypnotized by the beauty of fabric and without a thought of consequences, she cut panels from the curtains and from her mother’s evening dress to make outfits for her dolls. Those early creative endeavours were not always appreciated at home!",
-      image: images.diannaPortrait,
+      image: images.storyFabric,
     },
     {
       numeral: "II",
