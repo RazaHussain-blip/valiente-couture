@@ -41,6 +41,8 @@ const photos = {
     { position: "50% 40%" }),
   redCoat: img("red-wool-coat-printed-lining.jpeg", "Red wool coat with a stand collar and a bold printed lining on a dress form", 480, 853,
     { position: "50% 15%" }),
+  diannaHorse: img("dianna-grey-horse-portrait.jpeg", "Dianna resting her head against her grey horse at the paddock fence", 540, 593,
+    { position: "40% 50%" }),
   showJacket: img("coat img-1.jpeg", "Custom equestrian show jacket with snaffle-bit buttons on a dress form", 894, 1600,
     { position: "50% 35%" }),
   showJacketDetail: img("coat img-2.jpeg", "Close-up of the show jacket's shaped seams, hand-finished pocket and snaffle-bit buttons", 900, 1600,
@@ -135,7 +137,7 @@ export const images = {
   equestrian: photos.redCoat,
 
   /* Contact */
-  tailoringDetail: photos.owner,
+  tailoringDetail: photos.diannaHorse,
 };
 
 /** Client logo (transparent versions extracted from "logo 2.png" by scripts/extract-logo.mjs). */
