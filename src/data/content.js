@@ -66,7 +66,7 @@ export const story = {
       numeral: "II",
       title: "A distinctive vision in equestrian fashion",
       text:
-        "Dianna’s creative vision extends beyond couture and bespoke clothing. She created an equestrian wear line that changed the language of jackets and breeches, infusing colour and flattering styles into traditional riding garb. Her designs brought a fresh perspective to equestrian clothing, combining the practical requirements of riding wear with a more individual and flattering sense of style. Her clothing was sold in prestigious stores such as Saks Fifth Avenue, Harrods and Kaufman’s, as well as in tack shops around North America and Europe.",
+        "Dianna’s creative vision extends beyond couture and bespoke clothing. She created an equestrian wear line that changed the language of jackets and breeches, infusing colour and flattering styles into traditional riding garb. Her designs brought a fresh perspective to equestrian clothing, combining the practical requirements of riding wear with a more individual and flattering sense of style. Her clothing was sold in prestigious stores such as Saks Fifth Avenue, Harrods and Kaufman’s, as well as in tack shops around North America and Europe. That discipline and passion from riding dressage has transferred into the discipline of perfection in couture.",
       image: images.storyEquestrian,
       imageCaption: "Meet Valiente — Rio’s Valiente, the inspiration of Valiente Couture",
     },
