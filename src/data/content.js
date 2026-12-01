@@ -40,6 +40,13 @@ export const hero = {
   cta: { label: "Discover Our Story", href: "#story" },
 };
 
+/* ---------------- Intro (storefront doors on page load) ---------------- */
+export const intro = {
+  heading: brand.tagline,
+  text: "Come into a journey of couture.", // alternative: "Come, enjoy, and understand the process of Valiente."
+  button: "Enter the Atelier",
+};
+
 /* ---------------- Our Story ---------------- */
 export const story = {
   label: "Couture and Bespoke",

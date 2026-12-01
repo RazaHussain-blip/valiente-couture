@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { brand, hero } from "../data/content";
+import { intro } from "../data/content";
 import Logo from "./Logo";
 
 /* Keep in step with "Storefront intro" timings in index.css:
@@ -9,7 +9,7 @@ const TOTAL_MS = 2700;
 /**
  * Boutique storefront shown on page load: the logo on the sign band and
  * a full-width pair of glass doors.
- * "Explore the Website" swings the doors open on their hinges, then the
+ * The intro button swings the doors open on their hinges, then the
  * view walks through the doorway into the site, and the overlay unmounts.
  *
  * phase: "closed" | "opening"
@@ -84,13 +84,13 @@ export default function StorefrontIntro({ phase, onOpen, onDone }) {
 
       <div className="store__content">
         <p id="store-heading" className="store__heading">
-          {brand.tagline}
+          {intro.heading}
         </p>
         <p id="store-text" className="store__text">
-          {hero.text}
+          {intro.text}
         </p>
         <button type="button" className="store__button" onClick={handleOpen} disabled={phase !== "closed"}>
-          Explore the Website
+          {intro.button}
           <span className="store__arrow" aria-hidden="true">
             &rarr;
           </span>
