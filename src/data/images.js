@@ -45,6 +45,8 @@ const photos = {
     { position: "50% 8%" }),
   jacketLining: img("tweed-jacket-lining.jpeg", "Dianna's hands finishing the silk lining of a Chanel-style tweed jacket", 624, 417,
     { position: "50% 45%" }),
+  floralTrousers: img("floral-trousers-fitting.jpeg", "Dianna pinning the hem of floral trousers on a dress form in her atelier", 1066, 1544,
+    { position: "50% 55%" }), // supplied with a trial-watermark overlay; replace with the clean original
   heroTweed: img("hero-tweed-jacket.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 288, 432,
     { position: "50% 25%" }), // low-resolution copy - replace with the full-size original when available
   showJacketAtelier: img("coat img-3.jpeg", "Tailored show jacket and silk stock on a wooden dress form in the atelier", 922, 1600,
@@ -84,7 +86,7 @@ export const images = {
   fabricSelection: photos.laceHem,
 
   /* Process (personal style cards) */
-  fabricsButtons: photos.houndstooth,
+  fabricsButtons: photos.floralTrousers,
   fabricSources: photos.tweedJacket,
   parisButtons: photos.showJacketDetail,
   tailoringProcess: photos.inProgress,

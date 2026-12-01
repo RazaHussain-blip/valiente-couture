@@ -99,6 +99,7 @@ export const processSteps = [
       "When talking about fashion, we are not talking about short-term trends, but about creating timeless personal style. Each garment is designed to complement the individual, reflect her personality and wear beautifully for years to come.",
     ],
     image: images.fabricsButtons,
+    ratio: "4 / 5", // portrait photo
   },
   {
     number: "02",

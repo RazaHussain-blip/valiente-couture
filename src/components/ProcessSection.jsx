@@ -28,7 +28,7 @@ export default function ProcessSection() {
                     </p>
                   ))}
                 </div>
-                <div className="journey-card__media">
+                <div className="journey-card__media" style={step.ratio ? { "--ratio": step.ratio } : undefined}>
                   <Photo
                     image={step.image}
                     className="journey-card__photo"

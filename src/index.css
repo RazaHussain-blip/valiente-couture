@@ -912,7 +912,7 @@ main > section {
 }
 
 .journey-card__photo {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: var(--ratio, 4 / 3);
 }
 
 .journey-card:hover .photo__img {
