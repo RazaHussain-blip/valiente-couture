@@ -72,8 +72,8 @@ const photos = {
   jacketSide: img("herringbone-jacket-side.jpeg", "Side view of a herringbone wool jacket with gold buttons and a welt pocket", 1200, 1600),
   jacketBack: img("herringbone-jacket-back.jpeg", "Back of a herringbone wool jacket with a centre pleat, on a dress form in the atelier", 1200, 1600),
   jeansPocket: img("turquoise-jeans-embroidered-pocket.jpeg", "Turquoise jeans in progress with an embroidered back pocket on the cutting table", 576, 768),
-  heroTweed: img("hero-tweed-jacket.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 288, 432,
-    { position: "50% 25%" }), // low-resolution copy - replace with the full-size original when available
+  heroTweed: img("hero-tweed-jacket-full.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 1066, 1600,
+    { position: "50% 25%" }),
   showJacketAtelier: img("coat img-3.jpeg", "Tailored show jacket and silk stock on a wooden dress form in the atelier", 922, 1600,
     { position: "35% 45%" }),
   tweedJacket: img("portfolio-img-1.jpeg", "Dianna's hand resting on a Chanel-style tweed jacket with braided trim", 1170, 1172,

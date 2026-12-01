@@ -494,8 +494,8 @@ main > section {
 
 .hero-slide .photo__img {
   object-fit: cover;
-  -webkit-mask-image: radial-gradient(ellipse closest-side at 50% 50%, #000 58%, transparent 100%);
-  mask-image: radial-gradient(ellipse closest-side at 50% 50%, #000 58%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse closest-side at 50% 50%, #000 90%, transparent 100%);
+  mask-image: radial-gradient(ellipse closest-side at 50% 50%, #000 90%, transparent 100%);
 }
 
 .photo--hero .photo-placeholder {
