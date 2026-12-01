@@ -37,6 +37,7 @@ const photos = {
     { position: "35% top", zoom: 1.05, origin: "50% 0%" }), // hides dark strip at the bottom
   diannaFitting: img("dianna-fitting-black-jacket.jpeg", "Dianna fitting a black tailored jacket on a dress form beside a gilded mirror", 1600, 1022,
     { position: "45% 40%" }),
+  redCoat: img("red-wool-coat-printed-lining.jpeg", "Red wool coat with a stand collar and a bold printed lining on a dress form", 480, 853),
   showJacket: img("coat img-1.jpeg", "Custom equestrian show jacket with snaffle-bit buttons on a dress form", 894, 1600,
     { position: "50% 35%" }),
   showJacketDetail: img("coat img-2.jpeg", "Close-up of the show jacket's shaped seams, hand-finished pocket and snaffle-bit buttons", 900, 1600,
@@ -152,5 +153,5 @@ export const galleries = {
   evening: [photos.blackJumpsuit, photos.plaidDress, photos.laceHem],
   outerwear: [photos.linedCoat, photos.camelCoat, photos.houndstooth],
   tailoring: [photos.inProgress, photos.jacketCollar, photos.coatLabel],
-  bespoke: [photos.waffleKnit, photos.tweedJacket, photos.diannaFitting, photos.owner],
+  bespoke: [photos.waffleKnit, photos.tweedJacket, photos.diannaFitting, photos.redCoat],
 };
