@@ -34,7 +34,7 @@ export const sections = [
 
 /* ---------------- Hero ---------------- */
 export const hero = {
-  eyebrow: brand.tagline,
+  eyebrow: "Start your journey into couture",
   titleLines: ["Fashion, elegance", "and", "comfort."],
   text: "Dianna creates custom garments that complement her clients’ style and fit in every way.",
   cta: { label: "Discover Our Story", href: "#story" },
