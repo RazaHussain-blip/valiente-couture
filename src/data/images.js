@@ -57,6 +57,12 @@ const photos = {
   clientJumpsuit: img("client-black-jumpsuit-smile.jpeg", "A smiling client in a comfortable black jumpsuit made by Dianna", 511, 768,
     { position: "50% 20%" }),
   strawberryPocket: img("embroidered-pocket-strawberry-print.jpeg", "Embroidered turquoise pocket on a strawberry-print fabric", 576, 768),
+  coatLabel: img("herringbone-coat-label.jpeg", "Valiente Couture label inside a herringbone wool coat with a paisley silk lining", 1200, 1600),
+  coatLining: img("herringbone-coat-paisley-lining.jpeg", "Hand-worked buttonholes on a herringbone coat beside its paisley silk lining", 1200, 1600),
+  jacketCollar: img("herringbone-jacket-collar-buttons.jpeg", "Collar and metal buttons of a herringbone wool jacket on a dress form", 1200, 1600,
+    { position: "50% 35%" }),
+  jacketSide: img("herringbone-jacket-side.jpeg", "Side view of a herringbone wool jacket with gold buttons and a welt pocket", 1200, 1600),
+  jacketBack: img("herringbone-jacket-back.jpeg", "Back of a herringbone wool jacket with a centre pleat, on a dress form in the atelier", 1200, 1600),
   jeansPocket: img("turquoise-jeans-embroidered-pocket.jpeg", "Turquoise jeans in progress with an embroidered back pocket on the cutting table", 576, 768),
   heroTweed: img("hero-tweed-jacket.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 288, 432,
     { position: "50% 25%" }), // low-resolution copy - replace with the full-size original when available
@@ -102,7 +108,9 @@ export const images = {
   fabricSourcesGallery: [photos.redButtons, photos.pinkCollar, photos.pinkLining],
   parisButtons: photos.ungaroLining,
   parisButtonsGallery: [photos.ungaroLining, photos.greenBlouse, photos.buttonCollection],
-  tailoringProcess: photos.inProgress,
+  tailoringProcess: { ...photos.inProgress, note: "Inside finished with silk" }, // label shown on the photo
+  tailoringProcessGallery: [{ ...photos.inProgress, note: "Inside finished with silk" },
+    photos.coatLabel, photos.coatLining, photos.jacketCollar, photos.jacketSide, photos.jacketBack],
   fitting: photos.clientJumpsuit,
   fittingGallery: [photos.clientJumpsuit, photos.strawberryPocket, photos.jeansPocket,
     { ...photos.greenBlouse, note: "These are real crystals" }], // `note` shows as a label on the photo in the slider

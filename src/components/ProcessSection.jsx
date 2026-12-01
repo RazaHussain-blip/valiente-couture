@@ -50,6 +50,7 @@ export default function ProcessSection() {
                       aria-label={`Open gallery, ${step.gallery.length} photos: ${step.image.alt}`}
                     >
                       {photo}
+                      {step.image.note && <span className="journey-card__note">{step.image.note}</span>}
                       <span className="cocreation-photo__hint" aria-hidden="true">
                         View gallery <span>{step.gallery.length}</span>
                       </span>
@@ -57,6 +58,7 @@ export default function ProcessSection() {
                   ) : (
                     <div className="journey-card__media" style={style}>
                       {photo}
+                      {step.image.note && <span className="journey-card__note">{step.image.note}</span>}
                     </div>
                   )}
                 </li>

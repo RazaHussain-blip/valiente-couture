@@ -136,6 +136,7 @@ export const processSteps = [
       "Her experience helps make the choices easier, ensuring that every decision stays in line with the client’s goals for the garment, her personal fashion style and her lifestyle.",
     ],
     image: images.tailoringProcess,
+    gallery: images.tailoringProcessGallery,
   },
   {
     number: "05",
