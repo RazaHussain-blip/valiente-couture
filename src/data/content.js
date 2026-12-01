@@ -75,7 +75,7 @@ export const story = {
       title: "Couture and bespoke clothing creation",
       text:
         "Over the years, Dianna has studied extensively (you might even say compulsively) in many aspects of couture and bespoke clothing creation.",
-      image: images.jackets,
+      image: images.storyCouture,
     },
   ],
   quote: "As Dianna says, she is sculpting with fabric to create a perfect piece of clothing.",
