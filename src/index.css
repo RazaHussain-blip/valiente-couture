@@ -915,6 +915,24 @@ main > section {
   aspect-ratio: var(--ratio, 4 / 3);
 }
 
+/* a row photo that opens a gallery slider */
+.journey-card__media--gallery {
+  position: relative;
+  display: block;
+  width: 100%;
+  border: 0;
+  cursor: zoom-in;
+  text-align: inherit;
+}
+
+.journey-card__media--gallery:hover .cocreation-photo__hint {
+  background: var(--rose);
+}
+
+.journey-card__media--gallery:hover .cocreation-photo__hint span {
+  background: var(--paper);
+}
+
 .journey-card:hover .photo__img {
   transform: scale(calc(var(--zoom, 1) * 1.04));
 }

@@ -111,6 +111,8 @@ export const processSteps = [
       "Dianna has samples that clients can see and feel. With so many possibilities, part of her job is to help clients decide which fabrics will work best for their particular garment. The goal is to make a garment that will wear beautifully for years to come.",
     ],
     image: images.fabricSources,
+    ratio: "4 / 5", // portrait photo
+    gallery: images.fabricSourcesGallery, // clicking the photo opens these in a slider
   },
   {
     number: "03",

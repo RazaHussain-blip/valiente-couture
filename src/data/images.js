@@ -47,6 +47,9 @@ const photos = {
     { position: "50% 45%" }),
   floralTrousers: img("floral-trousers-fitting.jpeg", "Dianna pinning the hem of floral trousers on a dress form in her atelier", 1066, 1544,
     { position: "50% 55%" }), // supplied with a trial-watermark overlay; replace with the clean original
+  redButtons: img("red-tweed-buttons.jpeg", "Red buttons with twisted silver rings on a pink and orange tweed jacket", 480, 600),
+  pinkCollar: img("pink-tweed-collar-button.jpeg", "Collar of a pink tweed jacket fastened with a red and silver button", 1080, 1080),
+  pinkLining: img("pink-tweed-printed-lining.jpeg", "Pink tweed jacket with a colourful printed silk lining", 1080, 1080),
   heroTweed: img("hero-tweed-jacket.jpeg", "A smiling client wearing a Chanel-style tweed jacket made by Dianna", 288, 432,
     { position: "50% 25%" }), // low-resolution copy - replace with the full-size original when available
   showJacketAtelier: img("coat img-3.jpeg", "Tailored show jacket and silk stock on a wooden dress form in the atelier", 922, 1600,
@@ -87,7 +90,8 @@ export const images = {
 
   /* Process (personal style cards) */
   fabricsButtons: photos.floralTrousers,
-  fabricSources: photos.tweedJacket,
+  fabricSources: photos.redButtons,
+  fabricSourcesGallery: [photos.redButtons, photos.pinkCollar, photos.pinkLining],
   parisButtons: photos.showJacketDetail,
   tailoringProcess: photos.inProgress,
   fitting: photos.showJacketAtelier,
