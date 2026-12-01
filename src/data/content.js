@@ -96,7 +96,7 @@ export const processSteps = [
     caption: "Fashion, elegance and comfort",
     title: "A timeless personal style",
     paragraphs: [
-      "When talking about fashion, we are not talking about short-term trends, but about creating timeless personal style. Each garment is designed to complement the individual, reflect her personality and wear beautifully for years to come.",
+      "When talking about fashion, we are not talking about short-term trends, but about creating timeless personal style. Each garment is designed to complement the individual, reflect her personality, lifestyle, and comfort.",
     ],
     image: images.fabricsButtons,
     ratio: "4 / 5", // portrait photo
