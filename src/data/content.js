@@ -50,35 +50,36 @@ export const intro = {
 /* ---------------- Our Story ---------------- */
 export const story = {
   label: "Couture and Bespoke",
-  eyebrow: "Our Story",
-  title: ["Fascinated by fabric", "and design."],
+  title: ["How did a childhood fascination turn into a passion for couture?"],
   lead:
     "Fashion, elegance and comfort: these are the guiding principles for Dianna Coumont of Valiente Couture and Bespoke Services.",
+  /* Alternating rows: odd rows photo left / text right, even rows the reverse. */
   chapters: [
     {
       numeral: "I",
       title: "Fabric and design",
-      /* Not in the revised copy - kept from Dianna's original document. */
       text:
-        "Dianna has been fascinated by fabric and design for her whole life. As a child she cut panels from the curtains and from her mother’s long skirts to make dresses for her dolls. These early creative endeavours were not always appreciated at home!",
+        "Dianna has been passionate about fabric and design for her whole life. As a four-year-old child, hypnotized by the beauty of fabric and without a thought of consequences, she cut panels from the curtains and from her mother’s evening dress to make outfits for her dolls. Those early creative endeavours were not always appreciated at home!",
+      image: images.diannaPortrait,
     },
     {
       numeral: "II",
       title: "A distinctive vision in equestrian fashion",
       text:
         "Dianna’s creative vision extends beyond couture and bespoke clothing. She created an equestrian wear line that changed the language of jackets and breeches, infusing colour and flattering styles into traditional riding garb. Her designs brought a fresh perspective to equestrian clothing, combining the practical requirements of riding wear with a more individual and flattering sense of style. Her clothing was sold in prestigious stores such as Saks Fifth Avenue, Harrods and Kaufman’s, as well as in tack shops around North America and Europe.",
+      image: images.equestrian,
     },
     {
       numeral: "III",
       title: "Couture and bespoke clothing creation",
       text:
         "Over the years, Dianna has studied extensively (you might even say compulsively) in many aspects of couture and bespoke clothing creation.",
+      image: images.jackets,
     },
   ],
   quote: "As Dianna says, she is sculpting with fabric to create a perfect piece of clothing.",
   signature: brand.designer,
   signatureRole: brand.fullName,
-  mainImage: images.diannaPortrait,
 };
 
 /* ---------------- Fabrics & Craftsmanship (alternating rows) ---------------- */

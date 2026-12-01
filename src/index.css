@@ -701,105 +701,107 @@ main > section {
   border-left: 1.5px dashed var(--stitch);
 }
 
-.story-grid {
-  display: grid;
-  gap: clamp(3.5rem, 7vw, 7rem);
+/* Centred heading + sub-heading */
+.story-head {
+  max-width: 54rem;
+  margin: 0 auto clamp(2.5rem, 5vw, 3.75rem);
+  text-align: center;
 }
 
-.story-media {
-  position: relative;
-  align-self: start;
-  isolation: isolate;
-  padding-top: 2rem;
-}
-
-.story-media__main {
-  position: relative;
-  width: 84%;
-  margin-left: 6%;
-  padding: 10px;
-  background: var(--paper);
-  box-shadow: var(--shadow-card);
+.story-head__title {
+  margin-top: 0;
 }
 
 .story-lead {
-  max-width: 36em;
-  margin: 1.4rem 0 2rem;
+  max-width: 44em;
+  margin: 1.1rem auto 0;
+  color: var(--rose);
+  font-family: var(--font-heading);
+  font-size: clamp(1.2rem, 1.8vw, 1.4rem);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* Chapters: alternating photo / text rows */
+.story-rows {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.25rem, 4.5vw, 3.75rem);
+}
+
+.story-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.story-row__media {
+  padding: 10px;
+  background: var(--paper);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.6s var(--ease-out);
+}
+
+.story-row__photo {
+  aspect-ratio: 4 / 3;
+}
+
+.story-row:hover .story-row__media {
+  transform: translateY(-4px);
+}
+
+.story-row__body {
+  max-width: 34rem;
+}
+
+.story-row__marker {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 1.5px dashed var(--rose);
+  color: var(--rose);
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.story-row h3 {
+  margin: 0.8rem 0 0.7rem;
+  font-size: clamp(1.75rem, 2.6vw, 2.3rem);
+  line-height: 1.15;
+}
+
+.story-row p {
   font-size: var(--text-size);
   line-height: 1.8;
-  color: var(--ink);
 }
 
-.story-lead::first-letter {
-  float: left;
-  margin: 0.4rem 0.7rem 0 0;
-  font-family: var(--font-heading);
-  font-size: 4.9rem;
-  line-height: 0.75;
-  color: var(--rose);
-}
+@media (min-width: 900px) {
+  .story-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(2.5rem, 6vw, 5.5rem);
+  }
 
-/* Life journey, sewn together by a dashed thread */
-.story-journey {
-  position: relative;
-}
+  /* even rows: text left, photo right */
+  .story-row:nth-child(even) .story-row__media {
+    order: 1;
+  }
 
-.story-journey::before {
-  content: "";
-  position: absolute;
-  top: 1.5rem;
-  bottom: 2rem;
-  left: 1.5rem;
-  border-left: 1.5px dashed var(--stitch);
-}
+  .story-row:nth-child(odd) .story-row__media {
+    transform: rotate(-1.2deg);
+  }
 
-.story-chapter {
-  position: relative;
-  display: grid;
-  grid-template-columns: 3rem minmax(0, 1fr);
-  gap: 1.4rem;
-  padding-bottom: 1.6rem;
-}
+  .story-row:nth-child(even) .story-row__media {
+    transform: rotate(1.2deg);
+  }
 
-.story-chapter__marker {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 3rem;
-  height: 3rem;
-  border-radius: 50%;
-  background-color: var(--paper);
-  border: 1.5px dashed var(--rose-deep);
-  font-family: var(--font-heading);
-  font-size: 1.15rem;
-  font-style: italic;
-  color: var(--rose-deep);
-  transition: background-color 0.4s ease;
-}
-
-.story-chapter:hover .story-chapter__marker {
-  background-color: var(--blush);
-}
-
-.story-chapter__kicker {
-  font-size: 0.9rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--rose-deep);
-}
-
-.story-chapter h3 {
-  margin: 0.2rem 0 0.5rem;
-  font-size: clamp(1.5rem, 2vw, 1.7rem);
-  line-height: 1.25;
-}
-
-.story-chapter p:last-child {
-  max-width: 60ch;
-  font-size: var(--text-size);
-  line-height: 1.85;
+  .story-row:hover .story-row__media {
+    transform: rotate(0deg) translateY(-4px);
+  }
 }
 
 .story-quote {
@@ -1805,23 +1807,6 @@ main > section {
   }
 }
 
-@media (min-width: 1024px) {
-  .story-grid {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    align-items: start;
-  }
-
-  .story-media {
-    position: sticky;
-    top: 3rem;
-  }
-
-  .story-copy {
-    padding-top: 1.5rem;
-  }
-
-}
-
 /* copy + photo on the left, brief form on the right */
 @media (min-width: 1200px) {
   .invite-frame {
@@ -1839,11 +1824,6 @@ main > section {
 
   .story-label {
     display: none;
-  }
-
-  .story-media__main {
-    margin-left: 0;
-    width: 88%;
   }
 
 

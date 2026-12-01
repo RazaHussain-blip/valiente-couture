@@ -1,7 +1,10 @@
 import { story } from "../data/content";
 import Photo from "./Photo";
-import { FabricLabel } from "./decor/Textiles";
 
+/**
+ * Our Story: centred heading and sub-heading, then the chapters as
+ * alternating rows (photo | text, then text | photo), then the quote.
+ */
 export default function StorySection() {
   return (
     <section id="story" className="story" aria-labelledby="story-title">
@@ -10,41 +13,28 @@ export default function StorySection() {
       </div>
 
       <div className="container-x">
-        <div className="story-grid">
-          {/* Asymmetric, layered image composition */}
-          <div className="story-media" data-reveal>
-            <div className="story-media__main">
-              <Photo image={story.mainImage} className="aspect-4/5" sizes="(min-width: 1024px) 34vw, 85vw" />
-            </div>
-          </div>
+        <header className="story-head" data-reveal>
+          <h2 id="story-title" className="display-heading story-head__title">
+            {story.title.join(" ")}
+          </h2>
+          <p className="story-lead">{story.lead}</p>
+        </header>
 
-          {/* The journey */}
-          <div className="story-copy">
-            <div data-reveal>
-              <FabricLabel>{story.eyebrow}</FabricLabel>
-            </div>
-            <h2 id="story-title" className="display-heading" data-reveal>
-              {story.title.join(" ")}
-            </h2>
-            <p className="story-lead" data-reveal>
-              {story.lead}
-            </p>
-
-            <ol className="story-journey">
-              {story.chapters.map((chapter) => (
-                <li key={chapter.numeral} className="story-chapter" data-reveal>
-                  <span className="story-chapter__marker" aria-hidden="true">
-                    {chapter.numeral}
-                  </span>
-                  <div className="story-chapter__body">
-                    {chapter.kicker && <p className="story-chapter__kicker">{chapter.kicker}</p>}
-                    <h3>{chapter.title}</h3>
-                    <p>{chapter.text}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </div>
+        <div className="story-rows">
+          {story.chapters.map((chapter) => (
+            <article key={chapter.numeral} className="story-row" data-reveal>
+              <div className="story-row__media">
+                <Photo image={chapter.image} className="story-row__photo" sizes="(min-width: 900px) 40vw, 92vw" />
+              </div>
+              <div className="story-row__body">
+                <span className="story-row__marker" aria-hidden="true">
+                  {chapter.numeral}
+                </span>
+                <h3>{chapter.title}</h3>
+                <p>{chapter.text}</p>
+              </div>
+            </article>
+          ))}
         </div>
 
         {/* Oversized quotation and signature */}
